@@ -1,4 +1,4 @@
-const CACHE_NAME = 'brainlab-v19';
+const CACHE_NAME = 'brainlab-v20';
 const ASSETS = [
   './',
   './index.html',
